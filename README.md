@@ -1,7 +1,10 @@
 # AKS GitOps Platform — Argo CD promotion reference
 
-**Portfolio reference lab · standalone repository · sandbox only**
+![AKS GitOps Promotion — reference architecture](docs/engineering-architecture.svg)
 
+[Engineering design notes](docs/engineering-notes.md) · [Repository files](https://github.com/yeshpal-devops/aks-gitops-platform)
+
+**Portfolio reference lab · standalone repository · sandbox only**
 
 Kustomize base with staging/production overlays and an Argo CD AppProject restricted to the two target namespaces and this source repository. Both Application manifests are manual-sync to prevent accidental deployment. No real AKS cluster, Argo CD installation, ACR, or app image is provisioned.
 
@@ -24,6 +27,8 @@ Schema/path structure tests in `validate.py` can run with PyYAML installed. Thes
 
 ## Repository layout
 
+- `docs/engineering-architecture.svg` — architecture visual.
+- `docs/engineering-notes.md` — design, boundaries and verification.
 - `argocd/production.yaml`
 - `argocd/project.yaml`
 - `argocd/staging.yaml`
